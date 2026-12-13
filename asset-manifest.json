@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/learn-programming/static/css/main.bd333729.css",
+    "main.js": "/learn-programming/static/js/main.867da0a9.js",
+    "static/js/453.60ece4cd.chunk.js": "/learn-programming/static/js/453.60ece4cd.chunk.js",
+    "index.html": "/learn-programming/index.html",
+    "main.bd333729.css.map": "/learn-programming/static/css/main.bd333729.css.map",
+    "main.867da0a9.js.map": "/learn-programming/static/js/main.867da0a9.js.map",
+    "453.60ece4cd.chunk.js.map": "/learn-programming/static/js/453.60ece4cd.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bd333729.css",
+    "static/js/main.867da0a9.js"
+  ]
+}
